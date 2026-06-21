@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cafe</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+    <div class="wrapp-header">
+        <div class="navbar">
+            <div class="logo-wrap">
+                <h2>
+                    <img src="./img/coffee-logo-design-creative-idea-logo-elements-2.jpeg" alt="">
+                </h2>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="list-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="findus.html">Find Us</a></li>
+            </ul>
+        </div>
+        <nav class="mobile-nav" id="mobile-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="findus.html">Find Us</a>
+        </nav>
+    </div>
+
+  
+    <header class="bgimage">
+        <div class="text-left">
+            <span>Open daily · 6am – 5pm</span>
+        </div>
+        <div class="header-title">
+            <h1>The</h1>
+            <h1>Cafe</h1>
+        </div>
+        <div class="text-right">
+            <span>15 Adr Street, 5015</span>
+        </div>
+    </header>
+
+    
+    <div class="stats-bar">
+        <div class="stat">
+            <div class="number">200+</div>
+            <div class="label">Cups per day</div>
+        </div>
+        <div class="stat">
+            <div class="number">4.9</div>
+            <div class="label">Avg. Rating</div>
+        </div>
+        <div class="stat">
+            <div class="number">14+</div>
+            <div class="label">Years open</div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div class="body-container">
+            <div class="title-section">
+                <span><h4>Welcome</h4></span>
+            </div>
+            <div class="body-section">
+                <p>Founded in 2010, The Café has been a quiet corner for great conversations and even better coffee. We serve hand-crafted espresso drinks, fresh breakfast and lunch, and a warm atmosphere you'll want to return to.</p>
+                <p>
+                    <a href="about.html" style="font-weight:bold; text-decoration:underline; color:#000;">Read our story →</a>
+                    &nbsp;&nbsp;
+                    <a href="menu.html" style="font-weight:bold; text-decoration:underline; color:#000;">See the menu →</a>
+                </p>
+                <img class="image" src="./img/coffeeshop.jpg" alt="Inside the cafe">
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="footer">
+        <div>
+            <h3>About Us</h3>
+            <p>The Café is a cozy destination for coffee lovers, serving freshly brewed coffee, handcrafted beverages, and delicious pastries.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="findus.html">Find Us</a></li>
+                <li><a href="findus.html">Reservations</a></li>
+            </ul>
+            <div class="social">
+                <a href="#" target="_blank"><img src="./img/Facebook_Logo_2023.png" alt="Facebook"></a>
+                <a href="#" target="_blank"><img src="./img/tiktok-6338432_1280.png" alt="TikTok"></a>
+                <a href="#" target="_blank"><img src="./img/Instagram_icon.png" alt="Instagram"></a>
+                <a href="#" target="_blank"><img src="./img/Telegram_logo.svg.webp" alt="Telegram"></a>
+            </div>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>📍 15 Adr Street, 5015, NY</p>
+            <p>🕒 Open Daily: 6:00 AM – 5:00 PM</p>
+            <ul>
+                <li><a href="tel:+85512345678">📞 +855 12 345 678</a></li>
+                <li><a href="mailto:info@thecafe.com">✉ info@thecafe.com</a></li>
+            </ul>
+        </div>
+    </div>
+
+     <div class="copyright">
+    <p>Reference Project</p>
+    <a href="https://www.w3schools.com/w3css/tryw3css_templates_cafe.htm"
+       target="_blank"
+       rel="noopener noreferrer">
+       W3.CSS
+    </a>
+    </div>
+
+    <script>
+        const toggle = document.getElementById('mobile-menu');
+        const nav = document.getElementById('mobile-nav');
+        toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
+</body>
+</html>

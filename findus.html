@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Us · The Cafe</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+
+    <div class="wrapp-header">
+        <div class="navbar">
+            <div class="logo-wrap">
+                <h2>
+                    <img src="./img/coffee-logo-design-creative-idea-logo-elements-2.jpeg" alt="The Cafe Logo">
+                </h2>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="list-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="findus.html" class="active">Find Us</a></li>
+            </ul>
+        </div>
+        <nav class="mobile-nav" id="mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="findus.html" class="active">Find Us</a>
+        </nav>
+    </div>
+
+    <div class="page-hero">
+        <h1>Find Us</h1>
+        <p>Hours, location &amp; reservations</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container">
+        <div class="body-container">
+
+            <div class="title-section">
+                <span><h4>Hours &amp; Location</h4></span>
+            </div>
+
+            <div class="hours-grid">
+                <div class="hours-cell">
+                    <div class="day">Monday – Friday</div>
+                    <div class="time">6:00 AM – 5:00 PM</div>
+                </div>
+                <div class="hours-cell">
+                    <div class="day">Saturday – Sunday</div>
+                    <div class="time">7:00 AM – 5:00 PM</div>
+                </div>
+                <div class="hours-cell">
+                    <div class="day">Public Holidays</div>
+                    <div class="time">Closed</div>
+                </div>
+                <div class="hours-cell">
+                    <div class="day">Catering</div>
+                    <div class="time">By arrangement</div>
+                </div>
+            </div>
+
+            <div class="info-row">
+                <div class="label">Address</div>
+                <div class="value">15 Adr Street, 5015, NY</div>
+            </div>
+            <div class="info-row">
+                <div class="label">Phone</div>
+                <div class="value"><a href="tel:+85512345678">+855 12 345 678</a></div>
+            </div>
+            <div class="info-row">
+                <div class="label">Email</div>
+                <div class="value"><a href="mailto:info@thecafe.com">info@thecafe.com</a></div>
+            </div>
+
+            <img class="image" src="./img/map.jpg" alt="Map to the cafe">
+
+            <div class="body-section">
+                <p>
+                    <span class="bg-dark">FYI!</span>
+                    We offer full-service catering for any event, large or small. We understand your needs and will cater the food to satisfy the biggest criteria of them all — both look and taste.
+                </p>
+            </div>
+
+            <div class="title-section">
+                <span><h4>Make a Reservation</h4></span>
+            </div>
+
+            <div class="body-section">
+                <p><span>Reserve</span> a table, ask for today's special, or just send us a message:</p>
+            </div>
+
+            <div class="form">
+                <input class="input" type="text" placeholder="Your Name">
+                <input class="input" type="number" placeholder="Number of People" value="2">
+                <input class="input" type="datetime-local" placeholder="Date &amp; Time" value="2026-06-01T20:00">
+                <input class="input" type="text" placeholder="Message / Special Requirements">
+                <button type="button">Send Message</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>
+            <h3>About Us</h3>
+            <p>The Café is a cozy destination for coffee lovers, serving freshly brewed coffee, handcrafted beverages, and delicious pastries.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="findus.html">Find Us</a></li>
+                <li><a href="findus.html">Reservations</a></li>
+            </ul>
+            <div class="social">
+                <a href="#" target="_blank"><img src="./img/Facebook_Logo_2023.png" alt="Facebook"></a>
+                <a href="#" target="_blank"><img src="./img/tiktok-6338432_1280.png" alt="TikTok"></a>
+                <a href="#" target="_blank"><img src="./img/Instagram_icon.png" alt="Instagram"></a>
+                <a href="#" target="_blank"><img src="./img/Telegram_logo.svg.webp" alt="Telegram"></a>
+            </div>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>📍 15 Adr Street, 5015, NY</p>
+            <p>🕒 Open Daily: 6:00 AM – 5:00 PM</p>
+            <ul>
+                <li><a href="tel:+85512345678">📞 +855 12 345 678</a></li>
+                <li><a href="mailto:info@thecafe.com">✉ info@thecafe.com</a></li>
+            </ul>
+        </div>
+    </div>
+
+   <div class="copyright">
+    <p>Reference Project</p>
+    <a href="https://www.w3schools.com/w3css/tryw3css_templates_cafe.htm"
+       target="_blank"
+       rel="noopener noreferrer">
+       W3.CSS
+    </a>
+    </div>
+    
+    <script>
+        const toggle = document.getElementById('mobile-menu');
+        const nav = document.getElementById('mobile-nav');
+        toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
+</body>
+</html>
